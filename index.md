@@ -22,7 +22,7 @@ When model ranking is used, Tracebind sends the repository identifier, short com
 
 Forge logs record operational information such as scan counts, errors, project keys, and model token counts. The developer can use these logs to troubleshoot the app, subject to the installation's log-sharing settings.
 
-GitHub Pages hosts this policy. Tracebind adds no analytics to this page. GitHub logs visitor IP addresses for security and handles that information under its [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+Cloudflare Pages hosts this policy. Tracebind adds no analytics to this page. Cloudflare may process IP addresses and request information to deliver and protect the site. GitHub handles visits to the support tracker and information users submit there. See the [Cloudflare privacy policy](https://www.cloudflare.com/privacypolicy/) and [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## Retention and your choices
 
